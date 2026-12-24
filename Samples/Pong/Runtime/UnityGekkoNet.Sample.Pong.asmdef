@@ -1,0 +1,16 @@
+{
+    "name": "UnityGekkoNet.Sample.Pong",
+    "rootNamespace": "",
+    "references": [
+        "GUID:2c04cd467b5b06a4997cb0c690c6e4ba"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

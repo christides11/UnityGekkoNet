@@ -1,0 +1,16 @@
+{
+    "name": "UnityGekkoNet",
+    "rootNamespace": "",
+    "references": [
+        "GUID:222bbcf3c5b2d814a8540b02926eba64"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

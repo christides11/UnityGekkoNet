@@ -1,0 +1,11 @@
+{
+	"name": "com.christides.unitygekkonet",
+	"version": "1.0.0",
+	"displayName": "Unity GekkoNet",
+	"description": "GekkoNet for Unity.",
+	"unity": "6000.6",
+	"author": {
+		"name": "ChrisTides",
+		"url": ""
+	}
+}

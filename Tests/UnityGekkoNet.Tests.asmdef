@@ -1,0 +1,25 @@
+{
+    "name": "UnityGekkoNet.Tests",
+    "rootNamespace": "",
+    "references": [
+        "GUID:2c04cd467b5b06a4997cb0c690c6e4ba",
+        "GUID:4956696ffde77d9428d361e732556562"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.test-framework",
+            "expression": "0.0.1",
+            "define": ""
+        }
+    ],
+    "noEngineReferences": false
+}

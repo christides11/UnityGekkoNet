@@ -1,0 +1,18 @@
+{
+    "name": "UnityGekkoNet.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:2c04cd467b5b06a4997cb0c690c6e4ba"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
