@@ -1,10 +1,4 @@
-using System;
-using System.IO;
 using System.Runtime.InteropServices;
-using Unity.Collections.LowLevel.Unsafe;
-using Unity.Burst;
-using UnityEngine;
-using Unity.Mathematics;
 
 namespace UnityGekkoNet.Native
 {

@@ -1,12 +1,14 @@
-using UnityEngine;
 using UnityGekkoNet.Native;
 
 namespace UnityGekkoNet.Runtime
 {
     public unsafe class GekkoSession
     {
-        private GekkoSessionHandle sessionHandle;
+        private GekkoSessionHandle* sessionHandle;
+        internal GekkoSessionHandle* Handle => sessionHandle;
 
+        private PacketRouter router = new PacketRouter();
+        
         // Local play.
         public void Start()
         {
@@ -40,6 +42,16 @@ namespace UnityGekkoNet.Runtime
         public bool Seek(int toTick)
         {
             return false;
+        }
+        
+        public void SetTransport(IGekkoTransport transport)
+        {
+            router.Attach(transport, this);
+        }
+        
+        public IGekkoTransport GetTransport()
+        {
+            return router.Transport;
         }
     }
 }

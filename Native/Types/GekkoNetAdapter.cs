@@ -4,10 +4,10 @@ using System.Runtime.InteropServices;
 namespace UnityGekkoNet.Native
 {
     [StructLayout(LayoutKind.Sequential)]
-    internal struct GekkoNetAdapter
+    public struct GekkoNetAdapter
     {
-        public IntPtr send_data;
-        public IntPtr receive_data;
-        public IntPtr free_data;
+        public IntPtr sendData;
+        public IntPtr receiveData;
+        public IntPtr freeData;
     }
 }
